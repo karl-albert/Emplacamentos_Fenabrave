@@ -1,0 +1,4 @@
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+rag_assistente/.env
+rag_assistente/rag_core.py
